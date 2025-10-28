@@ -1,0 +1,20 @@
+{
+  "name": "pura-vida-pos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jdmora91/Pura-Vida-POS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jdmora91/Pura-Vida-POS/issues"
+  },
+  "homepage": "https://github.com/Jdmora91/Pura-Vida-POS#readme"
+}
